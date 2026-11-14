@@ -304,11 +304,22 @@ section:last-of-type {
 }
 
 /* === ABOUT === */
-#about p {
+#about p,
+#about .research-interests {
     font-size: 0.97rem;
     line-height: 1.85;
     color: var(--text-mid);
     max-width: 100%;
+}
+
+#about .research-interests {
+    list-style: disc;
+    padding-left: 1.25rem;
+    margin-bottom: 1.2em;
+}
+
+.research-interests li + li {
+    margin-top: 0.6rem;
 }
 
 /* === PUBLICATIONS === */
