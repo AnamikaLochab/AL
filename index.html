@@ -16,7 +16,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/main.css?v=20261114-research" />
+    <link rel="stylesheet" href="assets/css/main.css?v=white-charcoal-palette-v1" />
 </head>
 <body>
 
@@ -24,7 +24,7 @@
 <aside id="sidebar">
     <div class="sidebar-inner">
         <a href="#" class="avatar-link">
-            <img src="Files/sf.png" alt="Anamika Lochab" class="avatar-img" />
+            <img src="Files/profile-photo.jpg" alt="Anamika Lochab" class="avatar-img avatar-img--cropped" />
         </a>
         <h1 class="sidebar-name">Anamika Lochab</h1>
         <p class="sidebar-tagline">PhD Student &middot; Purdue CS</p>
@@ -81,53 +81,94 @@
             <li><strong>Safety:</strong> As models become more capable, how can we assess their susceptibility to adversarial inputs?</li>
             <li><strong>Privacy:</strong> How can we expand model capabilities with private data without compromising privacy?</li>
         </ul>
-        <p>
-            Going forward, I am especially interested in these questions for LLM agents, where long horizons, interaction
-            with tools and environments, and growing data demands make them harder to answer.
-        </p>
     </section>
 
     <!-- Publications -->
     <section id="publications">
         <div class="section-header">
-            <h2>Publications</h2>
+            <div class="pub-heading-row">
+                <h2>Publications</h2>
+                <a class="pub-scholar-link" href="https://scholar.google.com/citations?user=GsQz5PkAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+        <div class="pub-toolbar">
+            <div class="pub-filters" role="group" aria-label="Filter publications by research area" hidden>
+                <button type="button" class="pub-filter" data-filter="all" aria-pressed="true" aria-controls="publication-list">All</button>
+                <button type="button" class="pub-filter" data-filter="alignment" aria-pressed="false" aria-controls="publication-list">Alignment</button>
+                <button type="button" class="pub-filter" data-filter="safety" aria-pressed="false" aria-controls="publication-list">Safety</button>
+                <button type="button" class="pub-filter" data-filter="privacy" aria-pressed="false" aria-controls="publication-list">Privacy</button>
+            </div>
             <p class="pub-authors pub-contribution-note">* Equal contribution</p>
         </div>
-        <ol class="pub-list">
-            <li class="pub-item">
+        <ol class="pub-list" id="publication-list">
+            <li class="pub-item" data-area="privacy">
                 <h3><a href="https://arxiv.org/abs/2612.11466" target="_blank">Synthεto: Optimizing the Utility of Differentially Private Synthetic Text with Pipeline Search</a></h3>
-                <p class="pub-authors"><strong>Anamika Lochab</strong>, Sheshera Mysore, Maks Cegielski-Johnson, Sydney Graham, Ruqi Zhang, Zinan Lin,<br>Sihao Chen, Longqi Yang</p>
+                <p class="pub-authors"><strong>Anamika Lochab</strong>, Sheshera Mysore, Maks Cegielski-Johnson, Sydney Graham, Ruqi Zhang, Zinan Lin, Sihao Chen, Longqi Yang</p>
                 <span class="pub-venue pub-venue--review">Under Review</span>
+                <div class="pub-footer">
+                    <span class="pub-topic">Differential Privacy</span>
+                    <a class="pub-paper-link" href="https://arxiv.org/abs/2612.11466" target="_blank" rel="noopener noreferrer" aria-label="Read paper: Synthεto: Optimizing the Utility of Differentially Private Synthetic Text with Pipeline Search (opens in a new tab)">Paper <span aria-hidden="true">↗</span></a>
+                </div>
             </li>
-            <li class="pub-item">
+            <li class="pub-item" data-area="alignment">
                 <h3><a href="https://arxiv.org/abs/2605.00365" target="_blank">Uniform-Correct Policy Optimization: Breaking RLVR's Indifference to Diversity</a></h3>
                 <p class="pub-authors"><strong>Anamika Lochab</strong>, Bolian Li, Ruqi Zhang</p>
                 <span class="pub-venue pub-venue--review">Under Review</span>
+                <div class="pub-footer">
+                    <span class="pub-topic">RLVR</span>
+                    <a class="pub-paper-link" href="https://arxiv.org/abs/2605.00365" target="_blank" rel="noopener noreferrer" aria-label="Read paper: Uniform-Correct Policy Optimization: Breaking RLVR's Indifference to Diversity (opens in a new tab)">Paper <span aria-hidden="true">↗</span></a>
+                    <a class="pub-code-link" href="https://github.com/AnamikaLochab/UCPO" target="_blank" rel="noopener noreferrer" aria-label="View code: Uniform-Correct Policy Optimization: Breaking RLVR's Indifference to Diversity (opens in a new tab)">Code <span aria-hidden="true">↗</span></a>
+                </div>
             </li>
-            <li class="pub-item">
+            <li class="pub-item" data-area="alignment">
                 <h3><a href="https://arxiv.org/abs/2604.26326" target="_blank">Addressing Performance Saturation for LLM RL via Precise Entropy Curve Control</a></h3>
                 <p class="pub-authors"> Bolian Li, Yifan Wang, Yi Ding, <strong>Anamika Lochab</strong>, Ananth Grama, Ruqi Zhang</p>
                 <span class="pub-venue pub-venue--review">Under Review</span>
+                <div class="pub-footer">
+                    <span class="pub-topic">RLVR</span>
+                    <a class="pub-paper-link" href="https://arxiv.org/abs/2604.26326" target="_blank" rel="noopener noreferrer" aria-label="Read paper: Addressing Performance Saturation for LLM RL via Precise Entropy Curve Control (opens in a new tab)">Paper <span aria-hidden="true">↗</span></a>
+                    <a class="pub-code-link" href="https://github.com/lblaoke/entrocraft" target="_blank" rel="noopener noreferrer" aria-label="View code: Addressing Performance Saturation for LLM RL via Precise Entropy Curve Control (opens in a new tab)">Code <span aria-hidden="true">↗</span></a>
+                </div>
             </li>
-            <li class="pub-item pub-item--accepted">
+            <li class="pub-item pub-item--accepted" data-area="safety">
                 <h3><a href="https://arxiv.org/pdf/2510.17759" target="_blank">VERA-V: Variational Inference Framework for Jailbreaking Vision-Language Models</a></h3>
                 <p class="pub-authors">Qilin Liao*, <strong>Anamika Lochab*</strong>, Ruqi Zhang</p>
                 <span class="pub-venue">ICML 2026</span>
+                <div class="pub-footer">
+                    <span class="pub-topic">Red-teaming</span>
+                    <a class="pub-paper-link" href="https://arxiv.org/pdf/2510.17759" target="_blank" rel="noopener noreferrer" aria-label="Read paper: VERA-V: Variational Inference Framework for Jailbreaking Vision-Language Models (opens in a new tab)">Paper <span aria-hidden="true">↗</span></a>
+                    <a class="pub-code-link" href="https://github.com/kxwhiowo/VERA-V" target="_blank" rel="noopener noreferrer" aria-label="View code: VERA-V: Variational Inference Framework for Jailbreaking Vision-Language Models (opens in a new tab)">Code <span aria-hidden="true">↗</span></a>
+                </div>
             </li>
-            <li class="pub-item pub-item--accepted">
+            <li class="pub-item pub-item--accepted" data-area="safety">
                 <h3><a href="https://arxiv.org/abs/2506.22666" target="_blank">VERA: Variational Inference Framework for Jailbreaking Large Language Models</a></h3>
                 <p class="pub-authors"><strong>Anamika Lochab*</strong>, Lu Yan*, Patrick Pynadath*, Xiangyu Zhang, Ruqi Zhang</p>
                 <span class="pub-venue">NeurIPS 2025</span>
+                <div class="pub-footer">
+                    <span class="pub-topic">Red-teaming</span>
+                    <a class="pub-paper-link" href="https://arxiv.org/abs/2506.22666" target="_blank" rel="noopener noreferrer" aria-label="Read paper: VERA: Variational Inference Framework for Jailbreaking Large Language Models (opens in a new tab)">Paper <span aria-hidden="true">↗</span></a>
+                    <a class="pub-code-link" href="https://github.com/AnamikaLochab/VERA" target="_blank" rel="noopener noreferrer" aria-label="View code: VERA: Variational Inference Framework for Jailbreaking Large Language Models (opens in a new tab)">Code <span aria-hidden="true">↗</span></a>
+                </div>
             </li>
-            <li class="pub-item pub-item--accepted">
+            <li class="pub-item pub-item--accepted" data-area="alignment">
                 <h3><a href="https://arxiv.org/abs/2504.13134" target="_blank">Energy-Based Reward Models for Robust Language Model Alignment</a></h3>
                 <p class="pub-authors"><strong>Anamika Lochab</strong>, Ruqi Zhang</p>
                 <span class="pub-venue">COLM 2025</span>
+                <div class="pub-footer">
+                    <span class="pub-topic">Reward Modeling</span>
+                    <a class="pub-paper-link" href="https://arxiv.org/abs/2504.13134" target="_blank" rel="noopener noreferrer" aria-label="Read paper: Energy-Based Reward Models for Robust Language Model Alignment (opens in a new tab)">Paper <span aria-hidden="true">↗</span></a>
+                    <a class="pub-code-link" href="https://github.com/AnamikaLochab/EBRM" target="_blank" rel="noopener noreferrer" aria-label="View code: Energy-Based Reward Models for Robust Language Model Alignment (opens in a new tab)">Code <span aria-hidden="true">↗</span></a>
+                </div>
             </li>
-            <li class="pub-item pub-item--accepted">
+            <li class="pub-item pub-item--accepted" data-area="alignment">
                 <h3><a href="https://arxiv.org/abs/2406.16306" target="_blank">Cascade Reward Sampling for Efficient Decoding-Time Alignment</a></h3>
                 <p class="pub-authors">Bolian Li*, Yifan Wang*, <strong>Anamika Lochab*</strong>, Ananth Grama, Ruqi Zhang</p>
                 <span class="pub-venue">COLM 2025</span>
+                <div class="pub-footer">
+                    <span class="pub-topic">Decoding-time Alignment</span>
+                    <a class="pub-paper-link" href="https://arxiv.org/abs/2406.16306" target="_blank" rel="noopener noreferrer" aria-label="Read paper: Cascade Reward Sampling for Efficient Decoding-Time Alignment (opens in a new tab)">Paper <span aria-hidden="true">↗</span></a>
+                    <a class="pub-code-link" href="https://github.com/lblaoke/CARDS" target="_blank" rel="noopener noreferrer" aria-label="View code: Cascade Reward Sampling for Efficient Decoding-Time Alignment (opens in a new tab)">Code <span aria-hidden="true">↗</span></a>
+                </div>
             </li>
             
         </ol>
@@ -281,6 +322,27 @@ document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('#nav a').forEach(function (link) {
         link.addEventListener('click', closeMenu);
     });
+
+    // Keep all papers available when JavaScript is disabled.
+    var filters = document.querySelector('.pub-filters');
+    var filterButtons = document.querySelectorAll('.pub-filter');
+    var papers = document.querySelectorAll('.pub-item[data-area]');
+
+    function filterPapers(button) {
+        var area = button.dataset.filter;
+        papers.forEach(function (paper) {
+            paper.hidden = area !== 'all' && paper.dataset.area !== area;
+        });
+        filterButtons.forEach(function (item) {
+            item.setAttribute('aria-pressed', String(item === button));
+        });
+    }
+
+    filterButtons.forEach(function (button) {
+        button.addEventListener('click', function () { filterPapers(button); });
+    });
+    filterPapers(filterButtons[0]);
+    filters.hidden = false;
 
     // Active nav on scroll
     var sections = document.querySelectorAll('section[id]');
